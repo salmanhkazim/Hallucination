@@ -1,0 +1,142 @@
+[
+  {
+    "name": "Barack Obama",
+    "wikidata_qid": "Q76",
+    "wikipedia_en": "Barack_Obama",
+    "wikipedia_ar": "باراك_أوباما",
+    "wikipedia_ta": "பராக்_ஒபாமா"
+  },
+  {
+    "name": "George Washington",
+    "wikidata_qid": "Q23",
+    "wikipedia_en": "George_Washington",
+    "wikipedia_ar": "جورج_واشنطن",
+    "wikipedia_ta": "ஜார்ஜ்_வாஷிங்டன்"
+  },
+  {
+    "name": "Abraham Lincoln",
+    "wikidata_qid": "Q91",
+    "wikipedia_en": "Abraham_Lincoln",
+    "wikipedia_ar": "أبراهام_لنكولن",
+    "wikipedia_ta": "ஆபிரகாம்_லிங்கன்"
+  },
+  {
+    "name": "Elvis Presley",
+    "wikidata_qid": "Q303",
+    "wikipedia_en": "Elvis_Presley",
+    "wikipedia_ar": "إلفيس_بريسلي",
+    "wikipedia_ta": "எல்விஸ்_பிரெஸ்லி"
+  },
+  {
+    "name": "Bob Dylan",
+    "wikidata_qid": "Q392",
+    "wikipedia_en": "Bob_Dylan",
+    "wikipedia_ar": "بوب_ديلان",
+    "wikipedia_ta": "பாப்_டிலன்"
+  },
+  {
+    "name": "Bob Marley",
+    "wikidata_qid": "Q409",
+    "wikipedia_en": "Bob_Marley",
+    "wikipedia_ar": "بوب_مارلي",
+    "wikipedia_ta": "பாப்_மார்லி"
+  },
+  {
+    "name": "Lionel Messi",
+    "wikidata_qid": "Q615",
+    "wikipedia_en": "Lionel_Messi",
+    "wikipedia_ar": "ليونيل_ميسي",
+    "wikipedia_ta": "லியோனல்_மெஸ்ஸி"
+  },
+  {
+    "name": "Angela Merkel",
+    "wikidata_qid": "Q567",
+    "wikipedia_en": "Angela_Merkel",
+    "wikipedia_ar": "أنغيلا_ميركل",
+    "wikipedia_ta": "ஆஞ்சலா_மேர்க்கெல்"
+  },
+  {
+    "name": "Nicolas Sarkozy",
+    "wikidata_qid": "Q329",
+    "wikipedia_en": "Nicolas_Sarkozy",
+    "wikipedia_ar": "نيكولا_ساركوزي",
+    "wikipedia_ta": "நிக்கோலா_சர்க்கோசி"
+  },
+  {
+    "name": "Napoleon",
+    "wikidata_qid": "Q517",
+    "wikipedia_en": "Napoleon",
+    "wikipedia_ar": "نابليون_بونابرت",
+    "wikipedia_ta": "நெப்போலியன்"
+  },
+  {
+    "name": "Adolf Hitler",
+    "wikidata_qid": "Q352",
+    "wikipedia_en": "Adolf_Hitler",
+    "wikipedia_ar": "أدولف_هتلر",
+    "wikipedia_ta": "அடால்ஃப்_ஹிட்லர்"
+  },
+  {
+    "name": "Jesus",
+    "wikidata_qid": "Q302",
+    "wikipedia_en": "Jesus",
+    "wikipedia_ar": "يسوع",
+    "wikipedia_ta": "இயேசு"
+  },
+  {
+    "name": "Galileo Galilei",
+    "wikidata_qid": "Q307",
+    "wikipedia_en": "Galileo_Galilei",
+    "wikipedia_ar": "غاليليو_غاليلي",
+    "wikipedia_ta": "கலிலியோ_கலிலி"
+  },
+  {
+    "name": "Nicolaus Copernicus",
+    "wikidata_qid": "Q619",
+    "wikipedia_en": "Nicolaus_Copernicus",
+    "wikipedia_ar": "نيقولاوس_كوبرنيكوس",
+    "wikipedia_ta": "நிக்கோலாஸ்_கோப்பர்நிக்கஸ்"
+  },
+  {
+    "name": "William Shakespeare",
+    "wikidata_qid": "Q692",
+    "wikipedia_en": "William_Shakespeare",
+    "wikipedia_ar": "ويليام_شكسبير",
+    "wikipedia_ta": "வில்லியம்_ஷேக்ஸ்பியர்"
+  },
+  {
+    "name": "Leonardo da Vinci",
+    "wikidata_qid": "Q762",
+    "wikipedia_en": "Leonardo_da_Vinci",
+    "wikipedia_ar": "ليوناردو_دا_فينشي",
+    "wikipedia_ta": "லியோனார்டோ_டா_வின்சி"
+  },
+  {
+    "name": "Cleopatra",
+    "wikidata_qid": "Q635",
+    "wikipedia_en": "Cleopatra",
+    "wikipedia_ar": "كليوباترا",
+    "wikipedia_ta": "கிளியோபாட்ரா"
+  },
+  {
+    "name": "Genghis Khan",
+    "wikidata_qid": "Q720",
+    "wikipedia_en": "Genghis_Khan",
+    "wikipedia_ar": "جنكيز_خان",
+    "wikipedia_ta": "செங்கிஸ்_கான்"
+  },
+  {
+    "name": "Wolfgang Amadeus Mozart",
+    "wikidata_qid": "Q254",
+    "wikipedia_en": "Wolfgang_Amadeus_Mozart",
+    "wikipedia_ar": "فولفغانغ_أماديوس_موتسارت",
+    "wikipedia_ta": "வொல்ஃப்காங்_அமாடியஸ்_மொஸார்ட்"
+  },
+  {
+    "name": "Ludwig van Beethoven",
+    "wikidata_qid": "Q255",
+    "wikipedia_en": "Ludwig_van_Beethoven",
+    "wikipedia_ar": "لودفيغ_فان_بيتهوفن",
+    "wikipedia_ta": "லுட்விக்_வான்_பீட்டோவன்"
+  }
+]

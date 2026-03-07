@@ -1,0 +1,16 @@
+# Generated output files (produced by running the pipeline)
+outputs/*.json
+outputs/*.png
+outputs/*.csv
+
+# Wikidata cache (populated at runtime)
+wikidata_cache/*.json
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Data files generated at runtime
+data/wikidata_facts_all.json
+data/wikipedia_coverage.json
